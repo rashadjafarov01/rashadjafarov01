@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 494" width="840" height="494">
+<rect width="840" height="494" rx="16" fill="#101f32"/>
+<g font-family="Arial,sans-serif" fill="#e7f1fa" font-size="16">
+<text x="24" y="34" fill="#76e4d0" font-weight="bold">Recall by digit / %</text>
+<text x="24" y="74">0</text>
+<rect x="205.00" y="58" width="475.00" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="74" text-anchor="end">100.00</text>
+<text x="24" y="115">1</text>
+<rect x="205.00" y="99" width="444.02" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="115" text-anchor="end">93.48</text>
+<text x="24" y="156">2</text>
+<rect x="205.00" y="140" width="475.00" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="156" text-anchor="end">100.00</text>
+<text x="24" y="197">3</text>
+<rect x="205.00" y="181" width="475.00" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="197" text-anchor="end">100.00</text>
+<text x="24" y="238">4</text>
+<rect x="205.00" y="222" width="475.00" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="238" text-anchor="end">100.00</text>
+<text x="24" y="279">5</text>
+<rect x="205.00" y="263" width="464.67" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="279" text-anchor="end">97.83</text>
+<text x="24" y="320">6</text>
+<rect x="205.00" y="304" width="464.44" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="320" text-anchor="end">97.78</text>
+<text x="24" y="361">7</text>
+<rect x="205.00" y="345" width="475.00" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="361" text-anchor="end">100.00</text>
+<text x="24" y="402">8</text>
+<rect x="205.00" y="386" width="441.86" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="402" text-anchor="end">93.02</text>
+<text x="24" y="443">9</text>
+<rect x="205.00" y="427" width="453.89" height="20" rx="4" fill="#52ccba"/>
+<text x="812" y="443" text-anchor="end">95.56</text>
+</g></svg>

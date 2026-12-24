@@ -1,0 +1,1 @@
+AUC reached 0.824. The highest-risk decile had 2.93 times the average churn rate.

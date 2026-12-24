@@ -1,0 +1,1 @@
+Accuracy was 97.8% on 450 images. Digit 8 had the lowest recall (93.0%).

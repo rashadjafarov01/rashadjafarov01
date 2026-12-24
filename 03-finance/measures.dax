@@ -1,0 +1,5 @@
+// Import accounts.csv as accounts. Add each measure separately.
+Total Revenue = SUM(accounts[revenue])
+Operating Surplus = [Total Revenue] - SUM(accounts[cost])
+Plan Variance = [Operating Surplus] - SUM(accounts[plan])
+Operating Margin = DIVIDE([Operating Surplus], [Total Revenue])

@@ -1,31 +1,37 @@
-# Rashad Jafarov
-**Data Analytics & Data Science**  ·  `SQL`  `Python`  `Power BI`
+![Rashad Jafarov · Data Analytics and Data Science](banner.svg)
 
-I’m interested in what changes behind a headline number. When sales rise, are more customers buying, are existing customers returning, or is each order getting larger?
+![Python, SQL, Power BI, pandas and scikit-learn](tools.svg)
 
-### Customer analytics  /  01
+I explore questions about customers, revenue and forecasting. One example that interests me is how a business can keep the same number of buyers while losing half of its original customers. [See the nine-order SQL example](retention.sql).
 
-## Can a business lose half its customers and still look stable?
+### Selected work
 
-In this **illustrative retail dataset**, four customers bought something in January and four bought something in February. The total stayed flat, but only **two of the original four** came back.
+[Quarterly dashboard](03-finance/) · [Customer churn](02-churn/) · [Digit recognition](10-digits/)
 
-| Monthly activity | January | February |
-| :--- | ---: | ---: |
-| Orders | 4 | 5 |
-| Unique customers | 4 | 4 |
-| Customers from the January group | 4 | 2 |
+### Project index
 
-**50% retention** · A and C returned. E and F replaced B and D in the monthly count. A placed two February orders, so counting orders instead of people would inflate retention to 75%.
+| Study | Method | Result |
+| :--- | :--- | :--- |
+| [01 · E-commerce sales](01-retail/) | SQLite | Search leads with 98,371 USD after refunds. |
+| [02 · Customer churn](02-churn/) | Logistic regression | AUC reached 0.824. |
+| [03 · Financial dashboard](03-finance/) | HTML + pandas | Q3 had the lowest variance (-38k USD). |
+| [04 · Netflix catalog analysis](04-catalog/) | pandas | The TV share peaked at 40.2% in 2021 across 2,000 valid titles. |
+| [05 · Housing price estimation](05-housing/) | Ridge regression | Adding area reduced mean absolute error by 60,669 USD per home. |
+| [06 · Customer segmentation](06-segments/) | K-means | 2 groups scored highest (0.309). |
+| [07 · Workforce retention](07-workforce/) | SQLite | Sales had the highest rate, with 68 exits from 298 starting employees. |
+| [08 · Historical drawdowns](08-markets/) | Time series | AAPL recorded the deepest drawdown (-79.2%) in March 2003. |
+| [09 · Demand forecasting](09-forecast/) | Rolling backtest | Same weekday had the lowest average error at 11.1 orders. |
+| [10 · Handwritten digit recognition](10-digits/) | Classification | Accuracy was 97.8% on 450 images. |
 
-[View the SQLite query and sample data →](https://github.com/rashadjafarov01/rashadjafarov01/blob/HEAD/retention.sql)
+**Data and authorship** · These AI-assisted portfolio exercises use simulated data except for historical drawdowns and handwritten digits. The Netflix example uses a simulated schema, not actual Netflix statistics.
 
-<details>
-<summary>How to reproduce the result</summary>
+### Reproduce the studies
 
-Copy the full query into SQLite and run it as one statement. The first block contains all nine sample orders. The second keeps one row per customer per month. A left join keeps January customers in the denominator even when they did not return.
+Use Python 3.12 in a fresh virtual environment. After cloning this repository, run the following from its root.
 
-Expected output · `january_customers = 4` · `retained = 2` · `retention_pct = 50.0`
+```sh
+python -m pip install -r requirements.txt
+python run.py
+```
 
-</details>
-
-**Next question** · Do B and D come back in March? A single missed month is too little evidence to classify either customer as permanently lost.
+Run a single study with `python run.py 3`. The scripts use fixed seeds and local or bundled data. Each study checks its inputs or outputs and regenerates its own chart. The dashboard works offline.
