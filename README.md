@@ -1,27 +1,31 @@
-![Rashad Jafarov · Data Analytics and Data Science](banner.svg)
+[![Rashad Jafarov | Daily orders compared with the previous week](banner.svg)](https://github.com/rashadjafarov01/demand-forecasting)
+
+I use SQL and Python to investigate customer behavior, track financial performance and test forecasts. I’m especially interested in what an average can hide.
 
 ![Python, SQL, Power BI, pandas and scikit-learn](tools.svg)
 
-I explore questions about customers, revenue and forecasting. One example that interests me is how a business can keep the same number of buyers while losing half of its original customers. [See the nine-order SQL example](retention.sql).
+## Selected case studies
 
-### Selected work
-
-[Quarterly dashboard](https://github.com/rashadjafarov01/financial-dashboard) · [Customer churn](https://github.com/rashadjafarov01/customer-churn-prediction) · [Digit recognition](https://github.com/rashadjafarov01/rashadjafarov01/tree/main/10-digits)
-
-### Project index
-
-| Study | Method | Result |
+| Business question | Finding | Method |
 | :--- | :--- | :--- |
-| [01 · E-commerce sales](https://github.com/rashadjafarov01/ecommerce-sales-sql) | SQLite | Search leads with 98,371 USD after refunds. |
-| [02 · Customer churn](https://github.com/rashadjafarov01/customer-churn-prediction) | Logistic regression | AUC reached 0.824. |
-| [03 · Financial dashboard](https://github.com/rashadjafarov01/financial-dashboard) | HTML + pandas | Q3 had the lowest variance (-38k USD). |
-| [04 · Netflix catalog analysis](https://github.com/rashadjafarov01/netflix-catalog-analysis) | pandas | The TV share peaked at 40.2% in 2021 across 2,000 valid titles. |
-| [05 · Housing price estimation](https://github.com/rashadjafarov01/housing-price-estimation) | Ridge regression | Adding area reduced mean absolute error by 60,669 USD per home. |
-| [06 · Customer segmentation](https://github.com/rashadjafarov01/customer-segmentation) | K-means | 2 groups scored highest (0.309). |
-| [07 · Workforce retention](https://github.com/rashadjafarov01/workforce-analytics) | SQLite | Sales had the highest rate, with 68 exits from 298 starting employees. |
-| [08 · Historical drawdowns](https://github.com/rashadjafarov01/market-drawdowns) | Time series | AAPL recorded the deepest drawdown (-79.2%) in March 2003. |
-| [09 · Demand forecasting](https://github.com/rashadjafarov01/demand-forecasting) | Rolling backtest | Same weekday had the lowest average error at 11.1 orders. |
-| [10 · Handwritten digit recognition](https://github.com/rashadjafarov01/rashadjafarov01/tree/main/10-digits) | Classification | Accuracy was 97.8% on 450 images. |
+| [Which customers are most likely to leave?](https://github.com/rashadjafarov01/customer-churn-prediction) | **76 of 100** customers in the highest-risk group churned, compared with 26% across the full test set. | Logistic regression |
+| [Why did operating surplus miss plan?](https://github.com/rashadjafarov01/financial-dashboard) | **July alone** accounted for the entire $38k third-quarter shortfall. August and September offset each other. | Interactive dashboard · DAX |
+| [How should we forecast tomorrow’s orders?](https://github.com/rashadjafarov01/demand-forecasting) | Using the same weekday last week cut average error from **20.7 to 11.1 orders** compared with using yesterday. | 56-day backtest |
 
-**Data and authorship** · These AI-assisted portfolio exercises use simulated data except for historical drawdowns and handwritten digits. The Netflix example uses a simulated schema, not actual Netflix statistics.
+These three studies use simulated data. The banner shows the final 28 days of the demand study.
 
+<details>
+<summary><strong>Explore seven more projects</strong></summary>
+
+| Area | Projects |
+| --- | --- |
+| Customer analytics | [Sales after refunds](https://github.com/rashadjafarov01/ecommerce-sales-sql) · [Customer segmentation](https://github.com/rashadjafarov01/customer-segmentation) |
+| Markets and pricing | [Historical drawdowns](https://github.com/rashadjafarov01/market-drawdowns) · [Housing price estimates](https://github.com/rashadjafarov01/housing-price-estimation) |
+| People and media | [Workforce retention](https://github.com/rashadjafarov01/workforce-analytics) · [Catalog mix](https://github.com/rashadjafarov01/netflix-catalog-analysis) |
+| Machine learning | [Handwritten digit recognition](https://github.com/rashadjafarov01/rashadjafarov01/tree/main/10-digits) |
+
+</details>
+
+[SQL walkthrough · How can half the customers leave while the buyer count stays flat?](retention.sql)
+
+<sub>AI-assisted portfolio studies. The market and handwriting projects use historical prices and real digit samples. The other studies use simulated data.</sub>
