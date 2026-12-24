@@ -1,5 +1,4 @@
 from pathlib import Path
-import sys
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
@@ -7,7 +6,6 @@ from sklearn.pipeline import make_pipeline
 from sklearn.linear_model import LogisticRegression
 
 folder = Path(__file__).resolve().parent
-sys.path.insert(0, str(folder.parent))
 from common import report
 
 from sklearn.datasets import load_digits

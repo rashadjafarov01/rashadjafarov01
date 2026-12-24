@@ -1,1 +1,0 @@
-Adding area reduced mean absolute error by 60,669 USD per home.

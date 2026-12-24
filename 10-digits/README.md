@@ -1,4 +1,4 @@
-[← Portfolio](../README.md)  /  10  /  Classification
+[← Portfolio](https://github.com/rashadjafarov01)  /  10  /  Classification
 
 # Handwritten digit recognition
 
@@ -16,6 +16,13 @@ Real handwritten digits from the UCI optical recognition dataset distributed wit
 
 ## Reproduce
 
-From the repository root after [setup](../README.md#reproduce-the-studies), run `python run.py 10`. This refreshes the chart and finding.txt. The summary above describes the default run.
+Use Python 3.12 in a fresh virtual environment. From the 10-digits folder run
 
-[Analysis code](analysis.py) · [Chart code](../common.py)
+```sh
+python -m pip install -r requirements.txt
+python analysis.py
+```
+
+This regenerates the chart and finding.txt. The summary describes the default sample. This portfolio exercise was developed with AI assistance.
+
+[Analysis](analysis.py) · [Chart code](common.py)
