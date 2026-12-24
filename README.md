@@ -1,4 +1,4 @@
-[![Rashad Jafarov | Daily orders compared with the previous week](banner.svg)](https://github.com/rashadjafarov01/demand-forecasting)
+[![Rashad Jafarov | Daily orders compared with the previous week](https://raw.githubusercontent.com/rashadjafarov01/rashadjafarov01/66236137d929aa14a5ca65e8c078fdfb0d827936/banner.svg)](https://github.com/rashadjafarov01/demand-forecasting)
 
 I use SQL and Python to investigate customer behavior, track financial performance and test forecasts. I’m especially interested in what an average can hide.
 
