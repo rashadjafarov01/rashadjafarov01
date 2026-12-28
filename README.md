@@ -1,11 +1,17 @@
-[![Rashad Jafarov — data workstation, featuring Torrent](assets/data-workstation/desktop.svg)](PORTFOLIO.md)
+[![Rashad Jafarov — data workstation, featuring Torrent](assets/data-workstation/desktop.svg)](https://rashadjafarov01.github.io/rashadjafarov01/)
+
+<p align="center"><a href="https://rashadjafarov01.github.io/rashadjafarov01/"><b>▶ Open interactive workstation</b></a> · Click the monitor to launch the desktop.</p>
 
 <p align="center">
-  <a href="#project-explorer"><b>📁 Projects</b></a> &nbsp; · &nbsp;
-  <a href="PORTFOLIO.md"><b>📊 Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="#technology-toolbox"><b>🛠 Toolbox</b></a> &nbsp; · &nbsp;
-  <a href="retention.sql"><b>⌨ SQL terminal</b></a>
+  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><b>📄 About</b></a> &nbsp; · &nbsp;
+  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><b>📁 Projects</b></a> &nbsp; · &nbsp;
+  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><b>💾 Data</b></a> &nbsp; · &nbsp;
+  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><b>📊 Analytics</b></a> &nbsp; · &nbsp;
+  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><b>⌨ Terminal</b></a> &nbsp; · &nbsp;
+  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#toolkit"><b>🛠 Toolbox</b></a>
 </p>
+
+<p align="center"><sub>Or <a href="#project-explorer">browse the project folders here on GitHub.</a></sub></p>
 
 **This PC / Documents / Rashad's portfolio**
 
