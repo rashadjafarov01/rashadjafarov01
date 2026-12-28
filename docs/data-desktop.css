@@ -56,3 +56,7 @@ body{background:#24282b;display:block}
 .tray-icons{display:flex;align-items:center;gap:5px}.project-top-links{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;justify-content:flex-end}.project-top-links a{background:#edf3fa;border:1px solid #d5e1ef;color:#365b89;padding:6px 9px;border-radius:5px;font-size:11px;font-weight:600;text-decoration:none;white-space:nowrap}.project-top-links a:hover{background:#e2eaf7}.project-head{flex-wrap:wrap}.project-head>div:nth-child(2){flex:1;min-width:135px}@media(max-width:720px){.tray-icons{display:none}.project-top-links{margin-left:0;width:100%;justify-content:flex-start}}
 
 /* Data portfolio palette. */ .wallpaper{background:#bfe5f1 url('assets/data-aurora.svg') center/cover no-repeat}.study-note{font-size:12px;color:#687b91}.start-btn svg{fill:#617edc}.desktop-icon span{color:#193653}.desktop-icon img{filter:drop-shadow(0 3px 4px #324d7640)}.window .doc{color:#2c3b50}.window .doc a{color:#315a91}.doc .study-note{border-left:3px solid #8ac6d7;padding-left:10px} .window .win-title{background:#eaf3fb} .side button.active{background:#dbeafa}.avatar{background:#c7e5ee;color:#315a6c}
+/* Deep indigo Aurora wallpaper */
+.wallpaper{background:#101e3d url("assets/data-aurora.svg") center/cover no-repeat}
+.dark-wall #desktop .desktop-icon span{color:#f4f7ff;text-shadow:0 1px 4px #081428,0 1px 2px #081428;}
+.dark-wall #desktop .desktop-icon img{filter:drop-shadow(0 3px 4px #03091b77)}
