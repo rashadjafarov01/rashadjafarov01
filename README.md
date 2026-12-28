@@ -5,14 +5,15 @@
 <sub><a href="https://rashadjafarov01.github.io/rashadjafarov01/"><b>Open interactive desktop ↗</b></a></sub>
 
 <table><tr>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><img src="assets/data-icons/folder.svg" width="39" alt=""><br><sub><b>Projects</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/rashadjafarov01"><img src="assets/data-icons/github.svg" width="39" alt=""><br><sub><b>GitHub</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><img src="assets/data-icons/doc.svg" width="39" alt=""><br><sub><b>About Me</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#skills"><img src="assets/data-icons/code.svg" width="39" alt=""><br><sub><b>Tech Stack</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><img src="assets/data-icons/folder-work.svg" width="39" alt=""><br><sub><b>Data</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><img src="assets/data-icons/folder-climate.svg" width="39" alt=""><br><sub><b>Analytics</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#ml"><img src="assets/data-icons/folder-ai.svg" width="39" alt=""><br><sub><b>ML Lab</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><img src="assets/data-icons/terminal.svg" width="39" alt=""><br><sub><b>Terminal</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><img src="assets/data-icons/folder.svg" width="39" alt=""><br><sub><b>Projects</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://github.com/rashadjafarov01"><img src="assets/data-icons/github.svg" width="39" alt=""><br><sub><b>GitHub</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><img src="assets/data-icons/doc.svg" width="39" alt=""><br><sub><b>About Me</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#skills"><img src="assets/data-icons/code.svg" width="39" alt=""><br><sub><b>Tech Stack</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><img src="assets/data-icons/folder-work.svg" width="39" alt=""><br><sub><b>Data</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><img src="assets/data-icons/folder-climate.svg" width="39" alt=""><br><sub><b>Analytics</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#ml"><img src="assets/data-icons/folder-ai.svg" width="39" alt=""><br><sub><b>ML Lab</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><img src="assets/data-icons/terminal.svg" width="39" alt=""><br><sub><b>Terminal</b></sub></a></td>
+<td align="center" width="11.11%"><a href="https://www.linkedin.com/in/rashad-jafarov-/"><img src="assets/data-icons/linkedin.svg" width="39" alt=""><br><sub><b>LinkedIn</b></sub></a></td>
 </tr></table>
 
 </div>
@@ -30,7 +31,7 @@
 
 Exploring customer retention, sales trends, forecasting and data reliability with Python, SQL, PostgreSQL and Power BI.
 
-[GitHub](https://github.com/rashadjafarov01) · [Portfolio](https://github.com/rashadjafarov01/rashadjafarov01/blob/main/PORTFOLIO.md)
+[GitHub](https://github.com/rashadjafarov01) · [LinkedIn](https://www.linkedin.com/in/rashad-jafarov-/) · [Portfolio](https://github.com/rashadjafarov01/rashadjafarov01/blob/main/PORTFOLIO.md)
 
 </details>
 
