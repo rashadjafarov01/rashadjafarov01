@@ -1,31 +1,27 @@
-[![Rashad Jafarov — Data and Analytics portfolio](assets/portfolio-v2/hero.svg)](PORTFOLIO.md)
+[![Rashad Jafarov — Data and analytics](assets/portfolio-v3/hero.svg)](PORTFOLIO.md)
 
-## Featured Engineering
+## Selected work
 
-[![Torrent — data reliability, ETL, PostgreSQL and analytics](assets/portfolio-v2/torrent.svg)](https://github.com/rashadjafarov01/Torrent-project)
+[![Torrent / BDU Student Appeals — 50 of 50 local tests passed](assets/portfolio-v3/torrent.svg)](https://github.com/rashadjafarov01/Torrent-project)
 
-[Source code](https://github.com/rashadjafarov01/Torrent-project) · [Engineering case study](case-studies/torrent-data-engineering.md) · [Migration runbook](https://github.com/rashadjafarov01/Torrent-project/blob/main/docs/DATA_ENGINEERING.md)
+[Case study](case-studies/torrent-data-engineering.md) · [Source code](https://github.com/rashadjafarov01/Torrent-project) · [Migration runbook](https://github.com/rashadjafarov01/Torrent-project/blob/main/docs/DATA_ENGINEERING.md)
 
-<sub>AI-assisted extension of the [original BDU appeals project](https://github.com/bankkapitalaz/torrent). The database migration is staged; production integration and browser E2E remain outstanding.</sub>
+<sub>AI-assisted extension of the [original BDU project](https://github.com/bankkapitalaz/torrent) · Database migration staged, production E2E pending.</sub>
 
-## Explore the work
+<p align="center">
+  <a href="https://github.com/rashadjafarov01/customer-churn-prediction"><img src="assets/portfolio-v3/churn.svg" width="48%" alt="Churn prediction — 0.824 AUC"></a>
+  <a href="https://github.com/rashadjafarov01/demand-forecasting"><img src="assets/portfolio-v3/forecast.svg" width="48%" alt="Demand forecasting — 11.1 MAE"></a>
+</p>
 
-| [Customer churn](https://github.com/rashadjafarov01/customer-churn-prediction) | [Demand forecasting](https://github.com/rashadjafarov01/demand-forecasting) |
-| :---: | :---: |
-| [![Customer churn analysis](assets/portfolio-v2/churn.svg)](https://github.com/rashadjafarov01/customer-churn-prediction) | [![Demand forecasting backtest](assets/portfolio-v2/forecast.svg)](https://github.com/rashadjafarov01/demand-forecasting) |
-| [Financial dashboard](https://github.com/rashadjafarov01/financial-dashboard) | [E-commerce SQL](https://github.com/rashadjafarov01/ecommerce-sales-sql) |
-| [![Financial performance analytics](assets/portfolio-v2/finance.svg)](https://github.com/rashadjafarov01/financial-dashboard) | [![SQL sales analysis](assets/portfolio-v2/sql.svg)](https://github.com/rashadjafarov01/ecommerce-sales-sql) |
+**Business intelligence:** [Financial dashboard](https://github.com/rashadjafarov01/financial-dashboard) · [E-commerce SQL](https://github.com/rashadjafarov01/ecommerce-sales-sql) · [Workforce analytics](https://github.com/rashadjafarov01/workforce-analytics)
 
-### More projects
+**Applied ML & analysis:** [Segmentation](https://github.com/rashadjafarov01/customer-segmentation) · [Housing prices](https://github.com/rashadjafarov01/housing-price-estimation) · [Digit recognition](10-digits/) · [Netflix catalog](https://github.com/rashadjafarov01/netflix-catalog-analysis) · [Market drawdowns](https://github.com/rashadjafarov01/market-drawdowns)
 
-| **Applied ML** | **Analytics** |
-| :--- | :--- |
-| [Customer segmentation](https://github.com/rashadjafarov01/customer-segmentation) | [Workforce retention](https://github.com/rashadjafarov01/workforce-analytics) |
-| [Housing price estimation](https://github.com/rashadjafarov01/housing-price-estimation) | [Netflix catalog analysis](https://github.com/rashadjafarov01/netflix-catalog-analysis) |
-| [Handwritten digit recognition](10-digits/) | [Historical drawdowns](https://github.com/rashadjafarov01/market-drawdowns) |
+[**Explore the complete portfolio →**](PORTFOLIO.md) · [SQL retention walkthrough](retention.sql)
 
-[Full portfolio guide](PORTFOLIO.md) · [SQL retention walkthrough](retention.sql)
+<details>
+<summary>Study methodology &amp; project credits</summary>
 
----
+These are AI-assisted portfolio studies. Most use simulated datasets; the market and handwriting analyses use historical and real digit samples, respectively. Metrics describe the documented studies, not commercial deployments. Torrent is an AI-assisted extension of the [original BDU appeals project](https://github.com/bankkapitalaz/torrent); database migration is staged, and production integration and browser E2E remain outstanding. Graphical motifs are illustrative.
 
-<sub>AI-assisted portfolio studies. Most use simulated datasets; market and handwriting analyses use historical and real digit samples, respectively. Metrics describe the documented study data, not commercial deployments.</sub>
+</details>
