@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="252" viewBox="0 0 548 252">
+<defs><linearGradient id="hero" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5546F8"/><stop offset=".48" stop-color="#8463FF"/><stop offset="1" stop-color="#FF4F8C"/></linearGradient><linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8FFB8"/><stop offset="1" stop-color="#65EDD6"/></linearGradient></defs>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><rect width="548" height="252" rx="22" fill="#E8E3FF"/><rect x="0" y="0" width="548" height="10" rx="5" fill="#7756F5"/><text x="25" y="44" font-size="15" font-weight="800" letter-spacing="1.1" fill="#4A32B0">TIME SERIES</text>
+<text x="25" y="85" font-size="29" font-weight="800" fill="#201B36">Demand forecasting</text><text x="25" y="133" font-size="39" font-weight="800" fill="#4A32B0">11.1 orders</text>
+<text x="25" y="162" font-size="17" fill="#49415D">Lowest MAE in a 56-day rolling backtest</text>
+<text x="25" y="226" font-size="15" font-weight="700" fill="#4A32B0">Python · Backtesting</text><text x="522" y="226" text-anchor="end" font-size="14" fill="#49415D">Synthetic data · Open project ↗</text>
+<g transform="translate(428 59)"><path d="M0 92H90M0 62H90M0 32H90" stroke="#C8BAFA" stroke-width="2"/><path d="M1 80 15 54 31 76 45 24 60 51 75 32 89 8" fill="none" stroke="#7756F5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="89" cy="8" r="5" fill="#FF7BA5"/></g></g></svg>

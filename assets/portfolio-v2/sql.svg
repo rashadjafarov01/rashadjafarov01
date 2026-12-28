@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="252" viewBox="0 0 548 252">
+<defs><linearGradient id="hero" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5546F8"/><stop offset=".48" stop-color="#8463FF"/><stop offset="1" stop-color="#FF4F8C"/></linearGradient><linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8FFB8"/><stop offset="1" stop-color="#65EDD6"/></linearGradient></defs>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><rect width="548" height="252" rx="22" fill="#E7F6FF"/><rect x="0" y="0" width="548" height="10" rx="5" fill="#239DE9"/><text x="25" y="44" font-size="15" font-weight="800" letter-spacing="1.1" fill="#155D9A">DATA ANALYSIS</text>
+<text x="25" y="85" font-size="29" font-weight="800" fill="#201B36">E-commerce sales</text><text x="25" y="133" font-size="39" font-weight="800" fill="#155D9A">$98,371</text>
+<text x="25" y="162" font-size="17" fill="#49415D">Search revenue after simulated refunds</text>
+<text x="25" y="226" font-size="15" font-weight="700" fill="#155D9A">SQLite · Aggregations</text><text x="522" y="226" text-anchor="end" font-size="14" fill="#49415D">Synthetic data · Open project ↗</text>
+<g transform="translate(431 61)" fill="none" stroke="#2184C5" stroke-width="4"><ellipse cx="41" cy="15" rx="39" ry="12" fill="#A3D6FF"/><path d="M2 15v56c0 16 78 16 78 0V15M2 40c0 16 78 16 78 0M2 60c0 16 78 16 78 0"/></g></g></svg>

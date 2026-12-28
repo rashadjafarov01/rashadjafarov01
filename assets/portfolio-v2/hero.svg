@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320">
+<defs><linearGradient id="hero" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#5546F8"/><stop offset=".48" stop-color="#8463FF"/><stop offset="1" stop-color="#FF4F8C"/></linearGradient><linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8FFB8"/><stop offset="1" stop-color="#65EDD6"/></linearGradient></defs>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><rect width="1120" height="320" rx="26" fill="#FFF7EB"/>
+<path d="M730 0H1094Q1120 0 1120 26V294Q1120 320 1094 320H641Q710 252 690 155Q671 56 730 0Z" fill="url(#hero)"/>
+<circle cx="1025" cy="48" r="102" fill="#FF9FC1" opacity=".34"/><circle cx="694" cy="315" r="100" fill="#20E4D2" opacity=".65"/>
+<rect x="48" y="39" width="258" height="38" rx="19" fill="#E5D9FF"/><text x="65" y="64" fill="#4E25A8" font-size="18" font-weight="700" letter-spacing="1.4">DATA &amp; ANALYTICS</text>
+<text x="48" y="152" fill="#201B36" font-size="67" font-weight="800" letter-spacing="-2">Rashad Jafarov</text>
+<text x="51" y="197" fill="#49415D" font-size="25" font-weight="600">From raw data to meaningful insight.</text>
+<text x="51" y="233" fill="#685F76" font-size="19">Data development · Analytics · Applied ML</text>
+<g font-size="17" font-weight="700"><rect x="50" y="261" width="90" height="34" rx="17" fill="#B5F7E6"/><text x="95" y="283" text-anchor="middle" fill="#075E50">Python</text><rect x="148" y="261" width="67" height="34" rx="17" fill="#FFDBAE"/><text x="181.5" y="283" text-anchor="middle" fill="#8A410A">SQL</text><rect x="223" y="261" width="120" height="34" rx="17" fill="#DDD8FF"/><text x="283" y="283" text-anchor="middle" fill="#423098">PostgreSQL</text><rect x="351" y="261" width="101" height="34" rx="17" fill="#FFD1E3"/><text x="401.5" y="283" text-anchor="middle" fill="#982A58">Power BI</text></g>
+<g transform="translate(748 45)">
+<rect x="0" y="0" width="315" height="230" rx="22" fill="#FFFDF8" stroke="#fff" stroke-width="3"/>
+<text x="24" y="40" fill="#31264F" font-size="22" font-weight="800">The data workflow</text>
+<g font-size="14" font-weight="700" text-anchor="middle"><rect x="22" y="65" width="78" height="62" rx="14" fill="#E5D9FF"/><text x="61" y="101" fill="#6540BB">Collect</text><rect x="119" y="65" width="78" height="62" rx="14" fill="#C7F7ED"/><text x="158" y="101" fill="#04645B">Clean</text><rect x="216" y="65" width="78" height="62" rx="14" fill="#FFD7E3"/><text x="255" y="101" fill="#993359">Analyze</text></g>
+<path d="M101 96H116m82 0h15" stroke="#786EA2" stroke-width="3" stroke-linecap="round"/><path d="M111 92L116 96 111 100m97-8 5 4-5 4" fill="none" stroke="#786EA2" stroke-width="3" stroke-linecap="round"/>
+<rect x="22" y="146" width="272" height="56" rx="14" fill="url(#mint)"/><text x="158" y="169" text-anchor="middle" fill="#1E4A42" font-size="13" font-weight="700" letter-spacing="1">OUTPUT</text><text x="158" y="189" text-anchor="middle" fill="#164C44" font-size="18" font-weight="800">Reproducible insight</text>
+</g><circle cx="1090" cy="293" r="6" fill="#FFF7EB"/><circle cx="1070" cy="293" r="6" fill="#B9F87D"/></g></svg>
