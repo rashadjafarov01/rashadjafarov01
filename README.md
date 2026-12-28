@@ -1,10 +1,19 @@
 <div align="center">
 
-[![Rashad's interactive desktop](assets/data-workstation/desktop.svg)](https://rashadjafarov01.github.io/rashadjafarov01/)
+[![Rashad's interactive desktop](assets/data-workstation/desktop-bright.svg)](https://rashadjafarov01.github.io/rashadjafarov01/)
 
 [**Open desktop ↗**](https://rashadjafarov01.github.io/rashadjafarov01/)
 
-[About](https://rashadjafarov01.github.io/rashadjafarov01/#about) · [Projects](https://rashadjafarov01.github.io/rashadjafarov01/#projects) · [Data](https://rashadjafarov01.github.io/rashadjafarov01/#data) · [Analytics](https://rashadjafarov01.github.io/rashadjafarov01/#analytics) · [Terminal](https://rashadjafarov01.github.io/rashadjafarov01/#terminal) · [Toolkit](https://rashadjafarov01.github.io/rashadjafarov01/#toolkit)
+<table><tr>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><img src="assets/data-workstation/icons/about.svg" width="38" alt=""><br><sub><b>About</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><img src="assets/data-workstation/icons/projects.svg" width="38" alt=""><br><sub><b>Projects</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><img src="assets/data-workstation/icons/data.svg" width="38" alt=""><br><sub><b>Data</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><img src="assets/data-workstation/icons/analytics.svg" width="38" alt=""><br><sub><b>Analytics</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><img src="assets/data-workstation/icons/terminal.svg" width="38" alt=""><br><sub><b>Terminal</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#toolkit"><img src="assets/data-workstation/icons/toolkit.svg" width="38" alt=""><br><sub><b>Toolkit</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/rashadjafarov01/rashadjafarov01/blob/main/PORTFOLIO.md"><img src="assets/data-workstation/icons/portfolio.svg" width="38" alt=""><br><sub><b>Portfolio</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/rashadjafarov01?tab=repositories"><img src="assets/data-workstation/icons/github.svg" width="38" alt=""><br><sub><b>GitHub</b></sub></a></td>
+</tr></table>
 
 </div>
 
