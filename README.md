@@ -1,19 +1,16 @@
-[![Rashad Jafarov — data workstation, featuring Torrent](assets/data-workstation/desktop.svg)](https://rashadjafarov01.github.io/rashadjafarov01/)
+<div align="center">
 
-<p align="center"><a href="https://rashadjafarov01.github.io/rashadjafarov01/"><b>▶ Open interactive workstation</b></a> · Click the monitor to launch the desktop.</p>
+[![Rashad's interactive desktop](assets/data-workstation/desktop.svg)](https://rashadjafarov01.github.io/rashadjafarov01/)
 
-<p align="center">
-  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><b>📄 About</b></a> &nbsp; · &nbsp;
-  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><b>📁 Projects</b></a> &nbsp; · &nbsp;
-  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><b>💾 Data</b></a> &nbsp; · &nbsp;
-  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><b>📊 Analytics</b></a> &nbsp; · &nbsp;
-  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><b>⌨ Terminal</b></a> &nbsp; · &nbsp;
-  <a href="https://rashadjafarov01.github.io/rashadjafarov01/#toolkit"><b>🛠 Toolbox</b></a>
-</p>
+[**Open desktop ↗**](https://rashadjafarov01.github.io/rashadjafarov01/)
 
-<p align="center"><sub>Or <a href="#project-explorer">browse the project folders here on GitHub.</a></sub></p>
+[About](https://rashadjafarov01.github.io/rashadjafarov01/#about) · [Projects](https://rashadjafarov01.github.io/rashadjafarov01/#projects) · [Data](https://rashadjafarov01.github.io/rashadjafarov01/#data) · [Analytics](https://rashadjafarov01.github.io/rashadjafarov01/#analytics) · [Terminal](https://rashadjafarov01.github.io/rashadjafarov01/#terminal) · [Toolkit](https://rashadjafarov01.github.io/rashadjafarov01/#toolkit)
 
-**This PC / Documents / Rashad's portfolio**
+</div>
+
+---
+
+**This PC / Documents**
 
 <details>
 <summary>📄 About Me.txt</summary>
@@ -24,9 +21,9 @@ I explore data development, analytics and data science through practical portfol
 
 </details>
 
-## Project explorer
+### Project explorer
 
-<details open>
+<details>
 <summary>📁 <b>Data Engineering</b></summary>
 
 ### [Torrent / BDU Student Appeals](https://github.com/rashadjafarov01/Torrent-project)
@@ -72,9 +69,12 @@ These are AI-assisted portfolio studies. Most use simulated datasets; market and
 
 </details>
 
-### Technology toolbox
+<details>
+<summary>🛠 Technology toolbox</summary>
 
 `Python` · `SQL` · `PostgreSQL` · `SQLite` · `pandas` · `scikit-learn` · `Power BI / DAX` · `Git`
+
+</details>
 
 <details>
 <summary>⌨ Terminal</summary>
