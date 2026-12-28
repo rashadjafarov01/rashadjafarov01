@@ -1,101 +1,187 @@
 <div align="center">
 
-[![Rashad's interactive desktop](assets/data-workstation/desktop-bright.svg)](https://rashadjafarov01.github.io/rashadjafarov01/)
+<a href="https://rashadjafarov01.github.io/rashadjafarov01/"><img src="assets/data-desktop-preview.svg" width="100%" alt="Rashad Jafarov's interactive desktop"></a>
 
-[**Open desktop ↗**](https://rashadjafarov01.github.io/rashadjafarov01/)
+<sub><a href="https://rashadjafarov01.github.io/rashadjafarov01/"><b>Open interactive desktop ↗</b></a></sub>
 
 <table><tr>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><img src="assets/data-workstation/icons/about.svg" width="38" alt=""><br><sub><b>About</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><img src="assets/data-workstation/icons/projects.svg" width="38" alt=""><br><sub><b>Projects</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><img src="assets/data-workstation/icons/data.svg" width="38" alt=""><br><sub><b>Data</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><img src="assets/data-workstation/icons/analytics.svg" width="38" alt=""><br><sub><b>Analytics</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><img src="assets/data-workstation/icons/terminal.svg" width="38" alt=""><br><sub><b>Terminal</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#toolkit"><img src="assets/data-workstation/icons/toolkit.svg" width="38" alt=""><br><sub><b>Toolkit</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/rashadjafarov01/rashadjafarov01/blob/main/PORTFOLIO.md"><img src="assets/data-workstation/icons/portfolio.svg" width="38" alt=""><br><sub><b>Portfolio</b></sub></a></td>
-<td align="center" width="12.5%"><a href="https://github.com/rashadjafarov01?tab=repositories"><img src="assets/data-workstation/icons/github.svg" width="38" alt=""><br><sub><b>GitHub</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#projects"><img src="assets/data-icons/folder.svg" width="39" alt=""><br><sub><b>Projects</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://github.com/rashadjafarov01"><img src="assets/data-icons/github.svg" width="39" alt=""><br><sub><b>GitHub</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#about"><img src="assets/data-icons/doc.svg" width="39" alt=""><br><sub><b>About Me</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#skills"><img src="assets/data-icons/code.svg" width="39" alt=""><br><sub><b>Tech Stack</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#data"><img src="assets/data-icons/folder-work.svg" width="39" alt=""><br><sub><b>Data</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#analytics"><img src="assets/data-icons/folder-climate.svg" width="39" alt=""><br><sub><b>Analytics</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#ml"><img src="assets/data-icons/folder-ai.svg" width="39" alt=""><br><sub><b>ML Lab</b></sub></a></td>
+<td align="center" width="12.5%"><a href="https://rashadjafarov01.github.io/rashadjafarov01/#terminal"><img src="assets/data-icons/terminal.svg" width="39" alt=""><br><sub><b>Terminal</b></sub></a></td>
 </tr></table>
 
 </div>
 
 ---
 
-**This PC / Documents**
+<img src="assets/data-icons/pc.svg" width="23" alt=""> **This PC** / Documents / Portfolio
 
 <details>
-<summary>📄 About Me.txt</summary>
+<summary><img src="assets/data-icons/doc.svg" width="21" alt=""> <b>About Me.txt</b></summary>
 
-I explore data development, analytics and data science through practical portfolio projects: from data preparation and SQL pipelines to statistical analysis, forecasting and predictive modelling.
+### Rashad Jafarov
 
-**Interests:** Data engineering · Business intelligence · Applied ML
+**Data Analytics · Data Science · Data Engineering**
+
+Exploring customer retention, sales trends, forecasting and data reliability with Python, SQL, PostgreSQL and Power BI.
+
+[GitHub](https://github.com/rashadjafarov01) · [Portfolio](https://github.com/rashadjafarov01/rashadjafarov01/blob/main/PORTFOLIO.md)
 
 </details>
 
 ### Project explorer
 
+<details open>
+<summary><img src="assets/data-icons/folder.svg" width="22" alt=""> <b>My Projects</b></summary>
+
 <details>
-<summary>📁 <b>Data Engineering</b></summary>
+<summary><img src="assets/data-icons/folder-work.svg" width="20" alt=""> <b>Data Engineering</b></summary>
 
-### [Torrent / BDU Student Appeals](https://github.com/rashadjafarov01/Torrent-project)
+#### [Torrent / BDU Appeals](https://github.com/rashadjafarov01/Torrent-project)
 
-Data quality checks, PostgreSQL migration tooling, reproducible ETL and analytics on an existing student-appeals application.
+Data quality and staged PostgreSQL migration for the original BDU appeals application.
 
-**50/50 local JavaScript and Python tests passed.** Database migration staged; production integration and browser E2E remain outstanding.
+`JavaScript · Python · PostgreSQL`
 
-[Source code](https://github.com/rashadjafarov01/Torrent-project) · [Engineering case study](case-studies/torrent-data-engineering.md) · [Migration runbook](https://github.com/rashadjafarov01/Torrent-project/blob/main/docs/DATA_ENGINEERING.md)
+[Case study](https://github.com/rashadjafarov01/rashadjafarov01/blob/main/case-studies/torrent-data-engineering.md) · [Migration runbook](https://github.com/rashadjafarov01/Torrent-project/blob/main/docs/DATA_ENGINEERING.md)
 
-<sub>AI-assisted extension of the [original BDU appeals project](https://github.com/bankkapitalaz/torrent).</sub>
+<sub>50/50 local tests passed. Database migration staged; production integration and browser E2E pending. AI-assisted extension of the [original BDU appeals project](https://github.com/bankkapitalaz/torrent).</sub>
+
 
 </details>
 
 <details>
-<summary>📂 <b>Machine Learning &amp; Forecasting</b></summary>
+<summary><img src="assets/data-icons/folder-ai.svg" width="20" alt=""> <b>Machine Learning</b></summary>
 
-- **[Customer churn](https://github.com/rashadjafarov01/customer-churn-prediction)** — Logistic regression; 0.824 AUC on synthetic subscriptions.
-- **[Demand forecasting](https://github.com/rashadjafarov01/demand-forecasting)** — Rolling backtest; 11.1 orders MAE on synthetic orders.
-- **[Customer segmentation](https://github.com/rashadjafarov01/customer-segmentation)** — K-means clustering on simulated retail data.
-- **[Housing prices](https://github.com/rashadjafarov01/housing-price-estimation)** — Ridge regression on synthetic property sales.
-- **[Digit recognition](10-digits/)** — Classification using the scikit-learn digits dataset.
+#### [Customer churn](https://github.com/rashadjafarov01/customer-churn-prediction)
+
+Logistic regression on synthetic subscriptions; 0.824 AUC on the documented holdout.
+
+`Python · scikit-learn · pandas`
+
+
+#### [Demand forecasting](https://github.com/rashadjafarov01/demand-forecasting)
+
+Rolling backtest on synthetic orders; 11.1 orders MAE.
+
+`Python · pandas`
+
+
+#### [Customer segmentation](https://github.com/rashadjafarov01/customer-segmentation)
+
+K-means clustering using simulated retail behavior.
+
+`Python · scikit-learn`
+
+
+#### [Housing price estimation](https://github.com/rashadjafarov01/housing-price-estimation)
+
+Ridge regression study using synthetic property sales.
+
+`Python · scikit-learn`
+
+
+#### [Digit recognition](https://github.com/rashadjafarov01/rashadjafarov01/tree/main/10-digits)
+
+Classification using real scikit-learn digits samples.
+
+`Python · scikit-learn`
+
+
 
 </details>
 
 <details>
-<summary>📊 <b>Business Intelligence &amp; Analytics</b></summary>
+<summary><img src="assets/data-icons/folder-climate.svg" width="20" alt=""> <b>Business Intelligence</b></summary>
 
-- **[Financial dashboard](https://github.com/rashadjafarov01/financial-dashboard)** — Budget variance analysis, pandas and DAX; synthetic accounts.
-- **[E-commerce SQL](https://github.com/rashadjafarov01/ecommerce-sales-sql)** — Sales and revenue analysis with SQLite; synthetic orders.
-- **[Workforce analytics](https://github.com/rashadjafarov01/workforce-analytics)** — Retention and rate analysis; synthetic data.
-- **[Netflix catalog](https://github.com/rashadjafarov01/netflix-catalog-analysis)** — Content distribution and trends; simulated catalog.
-- **[Market drawdowns](https://github.com/rashadjafarov01/market-drawdowns)** — Historical time-series and peak-to-trough analysis.
+#### [Financial dashboard](https://github.com/rashadjafarov01/financial-dashboard)
+
+Budget variance analysis with simulated accounts.
+
+`Python · pandas · Power BI / DAX`
+
+
+#### [E-commerce SQL](https://github.com/rashadjafarov01/ecommerce-sales-sql)
+
+Sales and revenue analysis from synthetic orders.
+
+`SQL · SQLite · Python`
+
+
+#### [Workforce analytics](https://github.com/rashadjafarov01/workforce-analytics)
+
+Retention and rate analysis on a synthetic workforce cohort.
+
+`SQL · SQLite · Python`
+
+
+#### [Netflix catalog](https://github.com/rashadjafarov01/netflix-catalog-analysis)
+
+Catalog distribution and trend analysis using simulated data.
+
+`Python · pandas`
+
+
+#### [Market drawdowns](https://github.com/rashadjafarov01/market-drawdowns)
+
+Peak-to-trough analysis on a historical Matplotlib sample.
+
+`Python · pandas`
+
+
 
 </details>
 
 <details>
-<summary>📘 Full project directory &amp; methodology</summary>
+<summary><img src="assets/data-icons/folder.svg" width="20" alt=""> <b>All projects</b></summary>
 
-[Open the complete portfolio guide](PORTFOLIO.md) · [Browse repositories](https://github.com/rashadjafarov01?tab=repositories)
+- [Torrent / BDU Appeals](https://github.com/rashadjafarov01/Torrent-project)
+- [Customer churn](https://github.com/rashadjafarov01/customer-churn-prediction)
+- [Demand forecasting](https://github.com/rashadjafarov01/demand-forecasting)
+- [Customer segmentation](https://github.com/rashadjafarov01/customer-segmentation)
+- [Housing price estimation](https://github.com/rashadjafarov01/housing-price-estimation)
+- [Digit recognition](https://github.com/rashadjafarov01/rashadjafarov01/tree/main/10-digits)
+- [Financial dashboard](https://github.com/rashadjafarov01/financial-dashboard)
+- [E-commerce SQL](https://github.com/rashadjafarov01/ecommerce-sales-sql)
+- [Workforce analytics](https://github.com/rashadjafarov01/workforce-analytics)
+- [Netflix catalog](https://github.com/rashadjafarov01/netflix-catalog-analysis)
+- [Market drawdowns](https://github.com/rashadjafarov01/market-drawdowns)
 
-These are AI-assisted portfolio studies. Most use simulated datasets; market and handwriting analyses use historical and real digit samples, respectively. Metrics describe documented study results, not commercial deployments. Desktop graphics are illustrative.
+[Complete portfolio and methodology](PORTFOLIO.md)
+
+</details>
 
 </details>
 
 <details>
-<summary>🛠 Technology toolbox</summary>
+<summary><img src="assets/data-icons/code.svg" width="21" alt=""> <b>Technology toolbox</b></summary>
 
-`Python` · `SQL` · `PostgreSQL` · `SQLite` · `pandas` · `scikit-learn` · `Power BI / DAX` · `Git`
+Python · SQL · PostgreSQL · SQLite · pandas · scikit-learn · Power BI / DAX · Git
 
 </details>
 
 <details>
-<summary>⌨ Terminal</summary>
+<summary><img src="assets/data-icons/terminal.svg" width="21" alt=""> <b>Terminal</b></summary>
 
 ```console
 $ whoami
 Rashad Jafarov
 $ ls projects/
 data-engineering/  machine-learning/  business-intelligence/
-$ open portfolio.md
 ```
 
-[Open portfolio guide](PORTFOLIO.md) · [SQL retention walkthrough](retention.sql)
+[Open interactive terminal](https://rashadjafarov01.github.io/rashadjafarov01/#terminal) · [SQL retention walkthrough](retention.sql)
+
+</details>
+
+<details>
+<summary><img src="assets/data-icons/doc.svg" width="21" alt=""> <b>Study notes &amp; credits</b></summary>
+
+AI-assisted portfolio studies. Most use simulated datasets; market and handwriting analyses use historical and real digit samples, respectively. Metrics refer to documented studies, not commercial deployments. The desktop layout is adapted from [Aytaj's portfolio](https://github.com/aytajshakarzade/aytajshakarzade).
 
 </details>
